@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: c5a63e562ea8c7f2d0bc5039f9c607c0cef851f7
   egitim_motoru:
     git:
       url: https://github.com/taktemurr-ops/egitim-motoru
-      ref: 9fb706a1ed9b4fb6ded8b8b55c5b9859d7ed54f8
+      ref: f3f95a6c2b2ffa2bf5cf051c66b7e333ebe52cd8
 
 dev_dependencies:
   flutter_test:
